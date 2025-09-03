@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <link rel="stylesheet" href="styles.css">
+    <title>Survey Form</title>
+  </head>
+  <body>
+    <h1 id="title">Internship Survey Form</h1>
+    <p id="description">As a software intern, you should demonstrate strong foundational programming skills, particularly in languages like Python and Java, along with a portfolio of well-documented, user-focused projects.</p>
+
+
+    <form id="survey-form">
+     <label for="name" id="name-label">Name: <input type="text" id="name" placeholder="Enter Your Name" required></label>
+
+     <label id="email-label" for="email">Email:<input type="email" id="email" placeholder="Enter Your Email" require></label>
+
+     <label id="number-label" for="age"> Age(OPtional): <input type="number" id="number" min="13" max=120 placeholder="Enter Your Age"><label>
+
+
+    <select id="dropdown">What field will you want to work on?
+       <option>Frontend Development</option>
+       <option>Backend Development</option>
+       <option>Cyber Security</option>
+       <option>Data Analyst</option>
+       <option>DevOps</option>
+     </select>
+    
+    <label id="rd-btn">Choose the internship lenth:
+      <label>
+    <input type="radio" name="month" value="3" />3-Months</label>
+    <label>
+    <input type="radio" name="month" value="4"/>4-Months
+    </label>
+    <label>
+    <input type="radio" name="month" value="5" />5-Months</label>
+    </label>
+  
+
+  <label id="checkbox">
+    <input type="checkbox" name="checks" value="no" checked>No
+    <input type="checkbox" name="checks" value="yes">Yes
+  </label>
+    
+    
+    <textarea cols="31" rows="5">
+     </textarea>
+
+
+    <button id="submit" value="Submit">
+     Submit
+     </button>
+    </form>
+  </body>
+</html>
